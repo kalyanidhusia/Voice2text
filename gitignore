@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Voices and outputs (too large for git)
+tts-voices/
+output/
+*.onnx
+*.onnx.json
+*.wav
+*.mp3
+*.ogg
+out.*
+
+# Keep the sample input file though
+!examples/sample.txt
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Distribution
+build/
+dist/
+*.egg-info/
